@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Free Calendar Shading – Time blocks for Google Calendar</title>
+  <meta name="description" content="Shade recurring time blocks on Google Calendar. Free, no subscription, no account, no tracking." />
+  <link rel="icon" href="icon.png" />
+  <meta property="og:title" content="Free Calendar Shading" />
+  <meta property="og:description" content="Shade recurring time blocks on Google Calendar. Free, no subscription." />
+  <meta property="og:image" content="editor.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top wrap">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="28" height="28" />Free Calendar Shading</a>
+    <a class="install small" data-install href="#install">Add to Chrome</a>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <h1>See your time blocks right on Google&nbsp;Calendar.</h1>
+        <p class="lede">
+          Shade the hours you've set aside for deep work, the gym, or sleep. Your events stay on top,
+          and the colors repeat on whatever schedule you choose.
+        </p>
+        <p class="price">Free. No subscription, no account, no tracking.</p>
+        <div class="ctas" id="install">
+          <a class="install" data-install href="#">Add to Chrome, it's free</a>
+          <span class="soon" data-soon>Coming soon to the Chrome Web Store</span>
+        </div>
+      </div>
+
+      <figure class="demo" aria-label="Interactive example of a shaded week">
+        <div class="demo-grid" id="demo">
+          <div class="demo-hours" aria-hidden="true"></div>
+        </div>
+        <figcaption>Try it: drag down any day to shade a block.</figcaption>
+      </figure>
+    </section>
+
+    <section class="steps wrap" aria-labelledby="steps-h">
+      <h2 id="steps-h">Set up in a minute</h2>
+      <ol>
+        <li>
+          <h3>Add the extension</h3>
+          <p>Install it from the Chrome Web Store. It only asks to save its settings and to draw on Google Calendar.</p>
+        </li>
+        <li>
+          <h3>Draw your blocks</h3>
+          <p>Drag on the week view to create a block, drag to move it, and pull its edges to resize. Or start from Work, Lunch, or Sleep in one click.</p>
+        </li>
+        <li>
+          <h3>Open Google Calendar</h3>
+          <p>Your blocks show up behind your events in Day, Week, and 4-day views, and update the moment you change them.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="repeats wrap" aria-labelledby="repeats-h">
+      <div class="repeats-copy">
+        <h2 id="repeats-h">Repeats the way your calendar does</h2>
+        <p>Pick the days, then how often. Skip a holiday without touching the rest, or split one day off when Fridays run short.</p>
+      </div>
+      <ul class="rules">
+        <li style="--c:#4f7cff"><b>Work</b><span>9 AM – 5 PM, weekdays</span></li>
+        <li style="--c:#22a06b"><b>Deep work</b><span>9 – 11:30 AM, every other week</span></li>
+        <li style="--c:#8e4ec6"><b>Planning</b><span>2 – 4 PM, first and last Friday of the month</span></li>
+        <li style="--c:#f2a93b"><b>Lunch</b><span>Noon – 1 PM, weekdays, skipping Dec 25</span></li>
+        <li style="--c:#12a5b0"><b>Sleep</b><span>11 PM – 7 AM, every night</span></li>
+      </ul>
+    </section>
+
+    <section class="shot wrap" aria-label="The time block editor">
+      <img src="editor.png" width="1280" height="800" alt="The week editor, showing Work, Deep work, Lunch, and Gym blocks, with the Deep work block selected for editing." loading="lazy" />
+    </section>
+
+    <section class="privacy wrap" aria-labelledby="privacy-h">
+      <h2 id="privacy-h">Your calendar stays yours</h2>
+      <p>
+        The extension never reads, stores, or sends your events. Your blocks are saved in Chrome and
+        synced only between your own browsers. There are no servers, analytics, or ads.
+        <a href="privacy.html">Read the privacy policy</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <p>Questions or ideas? Email <a href="mailto:fcs@gouru.com">fcs@gouru.com</a>.</p>
+    <p><a href="privacy.html">Privacy policy</a></p>
+    <p class="fine">Made by Gouru Co. Not affiliated with or endorsed by Google.</p>
+  </footer>
+
+  <script>
+    // Set this once the Chrome Web Store listing is live.
+    const STORE_URL = "";
+    document.querySelectorAll("[data-install]").forEach((a) => {
+      if (STORE_URL) a.href = STORE_URL;
+      else a.setAttribute("aria-disabled", "true");
+    });
+    if (STORE_URL) document.querySelectorAll("[data-soon]").forEach((n) => n.remove());
+  </script>
+  <script src="demo.js"></script>
+</body>
+</html>
