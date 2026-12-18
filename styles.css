@@ -159,6 +159,11 @@ p { margin: 0; }
 .steps p { color: var(--ink-soft); }
 
 /* ---------- repeat rules ---------- */
+.more { padding: 72px 0; border-top: 1px solid var(--grid); display: grid; gap: 16px; }
+.more-lede { color: var(--ink-soft); max-width: var(--measure); }
+.more-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 16px; }
+.more-grid h3 { margin: 0 0 10px; }
+.more-grid ul { margin: 0; padding-left: 18px; display: grid; gap: 8px; color: var(--ink-soft); }
 .repeats {
   padding: 72px 0;
   border-top: 1px solid var(--grid);
@@ -196,6 +201,7 @@ p { margin: 0; }
 @media (max-width: 820px) {
   .hero, .repeats { grid-template-columns: 1fr; }
   .steps ol { grid-template-columns: 1fr; gap: 28px; }
+  .more-grid { grid-template-columns: 1fr; gap: 28px; }
   :root { --hour: 22px; }
 }
 @media (max-width: 480px) {
